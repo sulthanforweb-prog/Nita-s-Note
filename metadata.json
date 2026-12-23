@@ -1,0 +1,6 @@
+{
+  "name": "Nita's Notes",
+  "description": "A private, passcode-protected personal notes and emoji rating journal powered by Google Sheets via Apps Script.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
